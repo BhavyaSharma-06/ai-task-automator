@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Task Automator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 AI Task Automator</h1>
+    <p>Generate a beautiful presentation by entering your details below:</p>
+
+    <form id="chat-form">
+      <input type="text" id="user-name" placeholder="Your Name (for title slide)" required/>
+      <input type="text" id="user-input" placeholder="Topic (e.g. Photosynthesis)" required/>
+      <input type="number" id="slide-count" placeholder="Number of Slides (e.g. 5)" min="1" max="15"/>
+      
+      <label for="font-choice">Font:</label>
+      <select id="font-choice">
+        <option value="Segoe UI">Segoe UI</option>
+        <option value="Arial">Arial</option>
+        <option value="Comic Sans MS">Comic Sans</option>
+        <option value="Times New Roman">Times New Roman</option>
+      </select>
+
+      <label for="bg-color">Background Color:</label>
+      <input type="color" id="bg-color" value="#ffffff" />
+
+      <button type="submit">🎁 Generate Presentation</button>
+    </form>
+
+    <div id="chat-output"></div> <!-- ✅ Added to support JS -->
+    <div id="download-section"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
