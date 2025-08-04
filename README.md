@@ -1,98 +1,94 @@
 # 🎁 AI Task Automator: Presentation Generator
 
-An AI-powered web app that creates beautiful PowerPoint presentations from any topic you give it — using GPT summaries, personalized styling, and live downloads!
+An AI-powered web application that generates beautiful PowerPoint presentations from any topic using OpenAI, Flask, and python-pptx.
 
 ---
 
 ## ✨ Features
 
-- 🔍 Enter a topic like *Photosynthesis*, *Machine Learning*, or *Taj Mahal*
-- 🤖 AI (GPT-3.5) fetches content from Wikipedia or fallback sources
-- 📑 Automatically creates clean bullet-point summaries for each slide
-- 🎨 Customize:
-  - Your name (shown on title slide)
-  - Number of slides (e.g. 5)
-  - Font (e.g. Arial, Comic Sans)
-  - Background color (any hex color)
-- 📥 Instantly download the generated `.pptx` file
-- 🌐 Runs entirely in your browser — no extensions needed
-- 🧠 Powered by OpenAI + Flask + python-pptx
+- Enter any topic (e.g., Photosynthesis, Machine Learning)
+- Summarizes content using GPT-3.5
+- Automatically generates slides with:
+  - Clean bullet points
+  - Title slide with your name
+  - Custom font and background color
+- Instant `.pptx` download
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Tech Stack
 
-| Layer         | Tools Used                          |
-|--------------|-------------------------------------|
-| Frontend     | HTML, CSS, JavaScript               |
-| Backend      | Python Flask                        |
-| AI/LLM       | OpenAI GPT-3.5 via API              |
-| Presentation | python-pptx                         |
-| Env Mgmt     | python-dotenv                       |
-| Hosting      | Runs locally on `localhost:5000`    |
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Python Flask
+- **AI:** OpenAI GPT-3.5
+- **Presentation Engine:** python-pptx
+- **Environment Management:** python-dotenv
 
 ---
 
-## 🚀 How to Run This Project
+## 🚀 How to Run Locally
 
-### 1. Clone the Repository
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/your-username/ai-task-automator.git
+   cd ai-task-automator
+Create Virtual Environment
 
-```bash
-git clone https://github.com/your-username/ai-task-automator.git
-cd ai-task-automator
-2. Create a Virtual Environment
 bash
 Copy
 Edit
 python -m venv venv
-3. Activate the Environment
+Activate Environment
+
 On Windows:
 
 bash
 Copy
 Edit
 venv\Scripts\activate
-On Mac/Linux:
+On macOS/Linux:
 
 bash
 Copy
 Edit
 source venv/bin/activate
-4. Install the Requirements
+Install Dependencies
+
 bash
 Copy
 Edit
 pip install -r requirements.txt
-5. Set Up OpenAI API Key
-Create a .env file in the root folder and add:
+Add Your OpenAI API Key
 
-env
+Create a .env file in the root directory and add:
+
+ini
 Copy
 Edit
 OPENAI_API_KEY=your_openai_key_here
-6. Run the Flask App
+Run the App
+
 bash
 Copy
 Edit
 python app.py
-Then visit:
-🌐 http://127.0.0.1:5000
+Open in Browser
+Visit http://127.0.0.1:5000
 
-📂 Folder Structure
+📁 Project Structure
 bash
 Copy
 Edit
-├── app.py                  # Main Flask backend
+├── app.py               # Flask backend
 ├── templates/
-│   └── index.html          # Frontend form UI
+│   └── index.html       # Main frontend page
 ├── static/
-│   ├── styles.css          # CSS for layout
-│   └── script.js           # JS for form + download
-├── requirements.txt        # Python dependencies
-├── .env                    # Your API key (not pushed)
-├── .gitignore              # Files to ignore in git
-└── README.md               # Project overview
-
-🙋‍♂️ Author
+│   ├── styles.css       # Styling
+│   └── script.js        # Frontend JS logic
+├── .env                 # OpenAI key (not pushed)
+├── .gitignore           # Ignore sensitive/env files
+├── requirements.txt     # Python dependencies
+└── README.md            # Project documentation
+👨‍💻 Author
 Bhavya Sharma
-Made with 💜 using Flask, OpenAI, and pure frontend magic.
+Made with 💜 using Flask + GPT + PowerPoint automation.
